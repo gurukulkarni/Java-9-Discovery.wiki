@@ -6,8 +6,8 @@ Of course there are things that affect us developers and some of those are the o
 
 ### Disclaimer!
 Lists, and examples copied over from
-1. https://www.youtube.com/watch?v=8XmYT89fBKg&t=2243s
-2. https://www.youtube.com/watch?v=Yacu1yUktjY
-3. https://www.youtube.com/watch?v=GkP83hvdeMk
+1. [Exploring Java 9 by Venkat Subramaniam](https://www.youtube.com/watch?v=8XmYT89fBKg)
+2. [Exploring Java 9: The Key Parts by Venkat Subramaniam](https://www.youtube.com/watch?v=Yacu1yUktjY)
+3. [Real World Java 9](https://www.youtube.com/watch?v=GkP83hvdeMk)
 
 For more detailed examples -- See above videos. :)
