@@ -4,3 +4,10 @@ As [Java 8](http://www.oracle.com/technetwork/java/javase/8-whats-new-2157071.ht
 
 Of course there are things that affect us developers and some of those are the ones that we are here to talk about, But the Project Jigsaw as it is called actually affects . We will look at this in detail once we look at the Java 9 Modularization.
 
+### Disclaimer!
+Lists, and examples copied over from
+1. https://www.youtube.com/watch?v=8XmYT89fBKg&t=2243s
+2. https://www.youtube.com/watch?v=Yacu1yUktjY
+3. https://www.youtube.com/watch?v=GkP83hvdeMk
+
+For more detailed examples -- See above videos. :)
