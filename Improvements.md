@@ -13,4 +13,6 @@
 6. IntStream iterate (for loop for streams)
 7. Optional
 
-https://docs.oracle.com/javase/9/whatsnew/toc.htm#JSNEW-GUID-C23AFD78-C777-460B-8ACE-58BE5EA681F6
+[Java SE 9 - What's new?](https://docs.oracle.com/javase/9/whatsnew/toc.htm#JSNEW-GUID-C23AFD78-C777-460B-8ACE-58BE5EA681F6)
+
+[Real World Java EE Patterns -- Adam Bien](http://www.lulu.com/shop/adam-bien/real-world-java-ee-patterns-rethinking-best-practices/paperback/product-20372080.html)
