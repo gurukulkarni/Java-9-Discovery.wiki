@@ -5,7 +5,7 @@
     * Better Documentation
     * Better Graphics
     * Faster Compilation
-    * Better Nashorn Performance
+    * Better Nashorn Performance -- Some examples: [Personal](https://github.com/comdotlinux/java-exercises/tree/master/src/test/java/com/linux/nashorn), [Adam Bien](http://www.adam-bien.com/roller/abien/entry/how_to_use_scripting_with)
 2. Interface private methods
 3. Effectively final in try with resources
 4. _ is not allowed -- now a reserved Keyword
