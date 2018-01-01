@@ -3,3 +3,4 @@
 * [Core Java SE 9 for the Impatient, 2nd Edition By Cay S. Horstmann](http://www.informit.com/store/core-java-se-9-for-the-impatient-9780134694726)
 * [Java 9 for Programmers, 4th Edition By Paul J. Deitel, Harvey Deitel](http://www.informit.com/store/java-9-for-programmers-9780134777566) AKA Deitel & Deitel
 * https://www.safaribooksonline.com :: Free one month trial.
+* [Real World Java EE Patterns -- Adam Bien](http://www.lulu.com/shop/adam-bien/real-world-java-ee-patterns-rethinking-best-practices/paperback/product-20372080.html)
