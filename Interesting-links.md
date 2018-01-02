@@ -1,3 +1,5 @@
+* [Java Magazine -- 6 times a year -- It's Free!](http://www.oracle.com/technetwork/java/javamagazine/index.html) :: [Subscribe -- shortest Subscription form ever!](https://www.sub-forms.com/dragon/init.do?site=ora6028_jfnew)
+
 * Discount Code: IFBD45 for 45% Dicount. -- Inform IT -- Hope this works!
 * [Effective Java, 3rd Edition By Joshua Bloch](http://www.informit.com/store/effective-java-9780134685991) 
 * [Core Java SE 9 for the Impatient, 2nd Edition By Cay S. Horstmann](http://www.informit.com/store/core-java-se-9-for-the-impatient-9780134694726)
