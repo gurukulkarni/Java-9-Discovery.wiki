@@ -11,7 +11,6 @@
 [Jigsaw -- Quick Start](http://openjdk.java.net/projects/jigsaw/quick-start)
 
 Links to other Blogs ::
-[Java 9 - Modules](https://blog.andresteingress.com/2017/09/29/java-9-modules.html)
-[Introduction to Project Jigsaw](http://www.baeldung.com/project-jigsaw-java-modularity)
-
-[All Java 9 info](https://github.com/eugenp/tutorials/tree/master/core-java-9)
+* [Java 9 - Modules](https://blog.andresteingress.com/2017/09/29/java-9-modules.html)
+* [Introduction to Project Jigsaw](http://www.baeldung.com/project-jigsaw-java-modularity)
+* [All Java 9 info](https://github.com/eugenp/tutorials/tree/master/core-java-9)
