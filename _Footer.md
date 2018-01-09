@@ -7,6 +7,7 @@
 * [Java 9 JDK Download](http://www.oracle.com/technetwork/java/javase/downloads/jdk9-downloads-3848520.html)
 * [Visual Studio Code](https://code.visualstudio.com/download)
 * [Debian / Ubuntu / Linux Mint / derivatives JDK 9 installation](https://launchpad.net/~webupd8team/+archive/ubuntu/java)
+* [Graphviz](https://graphviz.gitlab.io/download/)
 
 I will frequently use 
 * `export PATH=/usr/lib/jvm/java-9-oracle/bin:/usr/lib/jvm/java-9-oracle/db/bin:/usr/lib/jvm/java-9-oracle/jre/bin:$PATH`
