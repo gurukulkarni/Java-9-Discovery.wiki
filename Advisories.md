@@ -1,3 +1,4 @@
+# From [Core Java SE 9 for the Impatient](http:  horstmann.com javaimpatient )
 
 * In the parlance of the Java Platform Module System, module M reads module N in the following cases:
     1. M requires N.
