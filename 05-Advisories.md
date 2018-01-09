@@ -13,3 +13,9 @@
 
     The first two rules imply that the packages in the automatic module act as if they were on the class path.
     The reason for using the module path is for the benefit of other modules, allowing them to express dependencies on this module.
+
+* Any class that is not on the module path is part of an unnamed module.
+    1. Technically, there may be more than one unnamed module, but all of them together act as if they were a single module, which is called the unnamed module.
+    2. As with automatic modules, the unnamed module can access all other modules, and all of its packages are exported and opened.
+    3. However, no named module can access the unnamed module. Therefore, migration to the Java Platform Module System is necessarily a bottom-up process.
+    4. The Java platform itself is modularized. Next, you modularize libraries, either by using automatic modules or by turning them into true modules.
