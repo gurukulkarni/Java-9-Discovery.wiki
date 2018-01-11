@@ -1,7 +1,7 @@
 * **I am currently using Java 8 and have NOT used java 9 in a real project.**
 * _Hence please forgive me for any mistakes and shortcomings in the explanations._
 * _They are a reflection on my understanding and the links I tried to provide are excellent resources that go far and beyond this session._
-* **I hope you enjoy it and are not disappointed with the content!**
+* **I hope you enjoy it and are not too bored with the content!**
 
 ### Links to installations
 * [Java 9 JDK Download](http://www.oracle.com/technetwork/java/javase/downloads/jdk9-downloads-3848520.html)
@@ -11,6 +11,8 @@
 
 I will frequently use 
 * `export PATH=/usr/lib/jvm/java-9-oracle/bin:/usr/lib/jvm/java-9-oracle/db/bin:/usr/lib/jvm/java-9-oracle/jre/bin:$PATH`
+* `find com -type f -name "*.class" -printf "Removing %p\n" -delete -o -name "*.jar" -printf "Removing %p\n" -delete`
+* `find com -type f -name "*.java" -printf "Compiling %p\n" -exec javac {} +`
 
 I am using
 * [Linux Mint 18.3 Cinnamon](https://linuxmint.com/rel_sylvia_cinnamon_whatsnew.php)
