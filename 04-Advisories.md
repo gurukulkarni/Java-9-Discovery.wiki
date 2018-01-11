@@ -1,6 +1,6 @@
 # From [Core Java SE 9 for the Impatient](http://horstmann.com/javaimpatient)
 ## Please get the book!!! It's really good!
-### This page will be removed after the session.
+### This page will be removed sometime after the session.
 
 * In the parlance of the Java Platform Module System, module M reads module N in the following cases:
     1. M requires N.
