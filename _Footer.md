@@ -14,9 +14,11 @@ I will frequently use
 * `find com -type f -name "*.class" -printf "Removing %p\n" -delete -o -name "*.jar" -printf "Removing %p\n" -delete`
 * `find com -type f -name "*.java" -printf "Compiling %p\n" -exec javac {} +`
 
-I am using
+For the session, I am using:
 * [Linux Mint 18.3 Cinnamon](https://linuxmint.com/rel_sylvia_cinnamon_whatsnew.php)
 * [Visual Studio Code](https://code.visualstudio.com/download)
+    * [Java Extension Pack](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack)
+    * [Build Java Web Apps](https://code.visualstudio.com/docs/java/java-tutorial)
 * [Webupd8 PPA as mentioned above](http://www.webupd8.org/2015/02/install-oracle-java-9-in-ubuntu-linux.html)
 * [Conky -- for statistics and system status](https://github.com/brndnmtthws/conky)
-* [My Conky Configuration is based on Green Apple Desktop](https://github.com/cptsky/conky/tree/master/Green%20Apple%20Desktop)
+    * [My Conky Configuration is based on Green Apple Desktop](https://github.com/cptsky/conky/tree/master/Green%20Apple%20Desktop)
