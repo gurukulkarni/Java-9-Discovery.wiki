@@ -6,8 +6,9 @@
 
 ### I will frequently use 
 * `export PATH=/usr/lib/jvm/java-9-oracle/bin:/usr/lib/jvm/java-9-oracle/db/bin:/usr/lib/jvm/java-9-oracle/jre/bin:$PATH`
-* `find com -type f -name "*.class" -printf "Removing %p\n" -delete -o -name "*.jar" -printf "Removing %p\n" -delete`
-* `find com -type f -name "*.java" -printf "Compiling %p\n" -exec javac {} +`
+* `find com -type f -name "*.class" -print -delete -o -name "*.jar" -print -delete`
+* `find com -type f -name "*.java" -print -exec javac {} +`
+* `find com -type f -name "*.class" -print | cut -d. -f 1 | tr '/' '.'`
 
 ### For the session, I am using:
 * [Linux Mint 18.3 Cinnamon](https://linuxmint.com/rel_sylvia_cinnamon_whatsnew.php)
