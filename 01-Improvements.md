@@ -12,6 +12,7 @@
 5. [Stream takeWhile / dropWhile](https://github.com/gurukulkarni/Java-9-Discovery/blob/master/com/linux/java/se/nine/improvements/StreamsImprovements.java)
 6. [IntStream iterate](https://github.com/gurukulkarni/Java-9-Discovery/blob/master/com/linux/java/se/nine/improvements/IntStreamImprovements.java)
 7. [Optional](https://github.com/gurukulkarni/Java-9-Discovery/blob/master/com/linux/java/se/nine/improvements/Optionals.java)
+   * [Javadocs Java SE 9 Optional](https://docs.oracle.com/javase/9/docs/api/java/util/Optional.html#ifPresentOrElse-java.util.function.Consumer-java.lang.Runnable-)
 
 [Java SE 9 - What's new?](https://docs.oracle.com/javase/9/whatsnew/toc.htm#JSNEW-GUID-C23AFD78-C777-460B-8ACE-58BE5EA681F6)
 
