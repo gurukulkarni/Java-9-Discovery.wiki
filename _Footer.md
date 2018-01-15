@@ -1,3 +1,5 @@
+### Discussions : [Java-9-Discovery](https://gitter.im/IDnow-Meetups/Java-9-Discovery)
+
 ### Links to installations
 * [Java 9 JDK Download](http://www.oracle.com/technetwork/java/javase/downloads/jdk9-downloads-3848520.html)
 * [Visual Studio Code](https://code.visualstudio.com/download)
