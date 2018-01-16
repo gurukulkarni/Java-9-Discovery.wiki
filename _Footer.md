@@ -6,7 +6,7 @@
 * [Debian / Ubuntu / Linux Mint / derivatives JDK 9 installation](https://launchpad.net/~webupd8team/+archive/ubuntu/java)
 * [Graphviz](https://graphviz.gitlab.io/download/)
 
-### I will frequently use 
+### I will frequently use (Probably only work on Linux)
 * `export PATH=/usr/lib/jvm/java-9-oracle/bin:/usr/lib/jvm/java-9-oracle/db/bin:/usr/lib/jvm/java-9-oracle/jre/bin:$PATH`
 * `find com -type f -name "*.class" -print -delete -o -name "*.jar" -print -delete`
 * `find com -type f -name "*.java" -print -exec javac {} +`
