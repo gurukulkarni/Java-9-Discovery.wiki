@@ -3,7 +3,7 @@
     * Better performance of -- Locking / Secure Apps / Graphics
     * Better use of Hardware
     * [Better Documentation](https://docs.oracle.com/javase/9/)
-    * Better Graphics
+    * [Better Graphics](https://docs.oracle.com/javase/9/whatsnew/toc.htm#JSNEW-GUID-F3F094FE-6542-441B-AA5D-766AE21D0A59)
     * Faster Compilation
     * Better Nashorn Performance -- Some examples: [Personal](https://github.com/comdotlinux/java-exercises/tree/master/src/test/java/com/linux/nashorn), [Adam Bien](http://www.adam-bien.com/roller/abien/entry/how_to_use_scripting_with)
 2. [Interface private methods](https://github.com/gurukulkarni/Java-9-Discovery/blob/master/com/linux/java/se/nine/improvements/privateinterfacemethods/SimpleUserService.java)
