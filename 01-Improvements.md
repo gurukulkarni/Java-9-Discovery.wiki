@@ -2,7 +2,7 @@
     * Better Use of memory
     * Better performance of -- Locking / Secure Apps / Graphics
     * Better use of Hardware
-    * Better Documentation
+    * [Better Documentation](https://docs.oracle.com/javase/9/)
     * Better Graphics
     * Faster Compilation
     * Better Nashorn Performance -- Some examples: [Personal](https://github.com/comdotlinux/java-exercises/tree/master/src/test/java/com/linux/nashorn), [Adam Bien](http://www.adam-bien.com/roller/abien/entry/how_to_use_scripting_with)
