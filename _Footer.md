@@ -16,6 +16,8 @@
 * [Linux Mint 18.3 Cinnamon](https://linuxmint.com/rel_sylvia_cinnamon_whatsnew.php)
 * [Visual Studio Code](https://code.visualstudio.com/download)
     * [Java Extension Pack](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack)
+    * [Debugger for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-debug)
+    * [Language support for Java](https://marketplace.visualstudio.com/items?itemName=redhat.java)
     * [Build Java Web Apps](https://code.visualstudio.com/docs/java/java-tutorial)
 * [Webupd8 PPA as mentioned above](http://www.webupd8.org/2015/02/install-oracle-java-9-in-ubuntu-linux.html)
 * [Conky -- for statistics and system status](https://github.com/brndnmtthws/conky)
