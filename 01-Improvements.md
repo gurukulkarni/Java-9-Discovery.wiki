@@ -5,7 +5,7 @@
     * [Better Documentation](https://docs.oracle.com/javase/9/)
     * [Better Graphics](https://docs.oracle.com/javase/9/whatsnew/toc.htm#JSNEW-GUID-F3F094FE-6542-441B-AA5D-766AE21D0A59)
     * Faster Compilation
-    * Better Nashorn Performance -- Some examples: [Personal](https://github.com/comdotlinux/java-exercises/tree/master/src/test/java/com/linux/nashorn), [Adam Bien](http://www.adam-bien.com/roller/abien/entry/how_to_use_scripting_with)
+    * [Better Nashorn Performance](https://docs.oracle.com/javase/9/whatsnew/toc.htm#JSNEW-GUID-EF16133E-F5C2-4DEB-AA4E-A0C73E92E2C3) -- Some examples: [Personal](https://github.com/comdotlinux/java-exercises/tree/master/src/test/java/com/linux/nashorn), [Adam Bien](http://www.adam-bien.com/roller/abien/entry/how_to_use_scripting_with)
 2. [Interface private methods](https://github.com/gurukulkarni/Java-9-Discovery/blob/master/com/linux/java/se/nine/improvements/privateinterfacemethods/SimpleUserService.java)
 3. [Effectively final in try with resources](https://github.com/gurukulkarni/Java-9-Discovery/blob/master/com/linux/java/se/nine/improvements/TryWithResources.java)
 4. _ is not allowed -- now a reserved Keyword
