@@ -1,4 +1,5 @@
 # Welcome to the Java-9-Discovery Meetup.
+![Java 9](https://384uqqh5pka2ma24ild282mv-wpengine.netdna-ssl.com/wp-content/uploads/2017/01/java9.png)
 
 ***
 
