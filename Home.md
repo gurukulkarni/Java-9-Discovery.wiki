@@ -1,6 +1,7 @@
 # Welcome to the Java-9-Discovery Meetup.
-![Java 9](https://384uqqh5pka2ma24ild282mv-wpengine.netdna-ssl.com/wp-content/uploads/2017/01/java9.png)
-[Image Source](https://blog.takipi.com/java-9-will-change-the-way-you-traverse-stack-traces/)
+<a href="https://blog.takipi.com/java-9-will-change-the-way-you-traverse-stack-traces/">
+<img src="https://384uqqh5pka2ma24ild282mv-wpengine.netdna-ssl.com/wp-content/uploads/2017/01/java9.png" width="200"></a>
+
 ***
 
 As [Java 8](http://www.oracle.com/technetwork/java/javase/8-whats-new-2157071.html) was hailed as a great release for developers, due to the introduction of Streams, Lambda expressions, Method references, Completable future, Optionals and many others things that helped us write code in functional style. It was really a new way to think how we write code. Dare I say the buzz word? It was a "paradigm shift".
