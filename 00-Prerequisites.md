@@ -6,3 +6,5 @@
 ###  [Windows](https://docs.oracle.com/javase/9/install/installation-jdk-and-jre-microsoft-windows-platforms.htm#JSJIG-GUID-A7E27B90-A28D-4237-9383-A58B416071CA)
 ###  [Mac](https://docs.oracle.com/javase/9/install/installation-jdk-and-jre-macos.htm#JSJIG-GUID-2FE451B0-9572-4E38-A1A5-568B77B146DE)
 ## 3. Your favorite IDE. I will use VS Code | _See Footer for links._
+
+![](http://www.oracle.com/webfolder/technetwork/tutorials/mooc/images/dukeTeachingSmall.png)
