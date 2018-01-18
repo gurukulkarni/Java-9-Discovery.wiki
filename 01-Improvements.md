@@ -1,3 +1,5 @@
+<a href="http://wx1.sinaimg.cn/mw690/63918611gy1ffh6dxfdu4j20lx0d6753.jpg"><img src="http://wx1.sinaimg.cn/mw690/63918611gy1ffh6dxfdu4j20lx0d6753.jpg" width="300"></a>
+
 1. Free Stuff when you upgrade
     * Better Use of memory
     * Better performance of -- Locking / Secure Apps / Graphics
