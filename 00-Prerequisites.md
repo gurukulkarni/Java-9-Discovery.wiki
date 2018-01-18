@@ -1,4 +1,6 @@
 # If you would like to try some of the examples
+* This page :: https://github.com/gurukulkarni/Java-9-Discovery/wiki
+* Discussion :: https://gitter.im/IDnow-Meetups/Java-9-Discovery
 ## 1. Java 9 Installed or Install It now
 ## 2. Your PATH setup correctly (Since I need Java 8 currently, I will update the PATH in each terminal.)
 ##   **Below links will help you with points 1 & 2** | _See footer for more info._
