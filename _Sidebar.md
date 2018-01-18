@@ -1,5 +1,5 @@
 ## Sidenotes
-* [IDnow contact and careers](https://www.idnow.eu/company/career-opportunities/)
+* [IDnow contact and careers](https://www.idnow.de/unternehmen/jobs/)
 * [Discuss, ask questions about the meetup](https://gitter.im/IDnow-Meetups/Java-9-Discovery)
 
 ## Interests
