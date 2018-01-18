@@ -1,3 +1,6 @@
+* This page :: https://github.com/gurukulkarni/Java-9-Discovery/wiki
+* Discussion :: https://gitter.im/IDnow-Meetups/Java-9-Discovery
+
 <a href="https://picodotdev.github.io/blog-bitix/2017/09/novedades-y-nuevas-caracteristicas-de-java-9-los-modulos/">
 <img src="https://picodotdev.github.io/blog-bitix/assets/images/posts/2017/263/duke-java-9.png" width="500"></a>
 
