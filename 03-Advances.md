@@ -1,11 +1,7 @@
 [Short Intro](https://docs.oracle.com/javase/9/whatsnew/toc.htm#JSNEW-GUID-527735CF-44E1-4144-919B-E7D7CC9CDD4D)
 
-Examples
-* [jpms-example](https://github.com/gurukulkarni/Java-9-Discovery/tree/01-jpms)
-* [jpms-example-fixed](https://github.com/gurukulkarni/Java-9-Discovery/tree/02-jpms-fixed)
-* [jpms-internal](https://github.com/gurukulkarni/Java-9-Discovery/tree/03-internal)
-* [jpms-internal-fixed](https://github.com/gurukulkarni/Java-9-Discovery/tree/04-internal-fixed)
-* [jpms-packages](https://github.com/gurukulkarni/Java-9-Discovery/tree/05-packages)
+JPMS Examples | [1](https://github.com/gurukulkarni/Java-9-Discovery/tree/01-jpms) [2](https://github.com/gurukulkarni/Java-9-Discovery/tree/02-jpms-fixed) [3](https://github.com/gurukulkarni/Java-9-Discovery/tree/03-internal) [4](https://github.com/gurukulkarni/Java-9-Discovery/tree/04-internal-fixed) [5](https://github.com/gurukulkarni/Java-9-Discovery/tree/05-packages)
+| See respective README.md for info on how to run them.
 
 [Jigsaw : The Umbrella spec](http://openjdk.java.net/projects/jigsaw/spec/)
 
