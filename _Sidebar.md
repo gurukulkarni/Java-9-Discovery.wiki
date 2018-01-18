@@ -1,6 +1,6 @@
 ## Sidenotes
 * [IDnow contact and careers](https://www.idnow.eu/company/career-opportunities/)
-* [Discuss the meetup, ask questions](https://gitter.im/IDnow-Meetups/Java-9-Discovery)
+* [Discuss, ask questions about the meetup](https://gitter.im/IDnow-Meetups/Java-9-Discovery)
 
 ## Interests
 * [Help Spread the word! JavaEE](https://javaee-guardians.io/2018/01/02/joint-community-open-letter-on-java-ee-naming-and-packaging/)
