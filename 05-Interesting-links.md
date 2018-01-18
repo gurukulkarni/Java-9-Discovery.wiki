@@ -1,3 +1,6 @@
+* This page :: https://github.com/gurukulkarni/Java-9-Discovery/wiki
+* Discussion :: https://gitter.im/IDnow-Meetups/Java-9-Discovery
+
 * [Java Magazine -- 6 times a year -- It's Free!](http://www.oracle.com/technetwork/java/javamagazine/index.html) :: [Subscribe -- shortest Subscription form ever!](https://www.sub-forms.com/dragon/init.do?site=ora6028_jfnew)
 
 * Discount Code: _**IFBD45**_ for 45% Dicount. -- Inform IT -- Hope this works!
