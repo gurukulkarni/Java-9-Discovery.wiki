@@ -9,3 +9,4 @@
 ## Find me
 * [Twitter @comdotlinux](https://twitter.com/comdotlinux)
 * [Github comdotlinux (Personal)](https://github.com/comdotlinux)
+* [LinkedIn guruprasad-kulkarni](https://www.linkedin.com/in/guruprasad-kulkarni-2592331a/)
