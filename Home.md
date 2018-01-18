@@ -7,7 +7,7 @@
 As [Java 8](http://www.oracle.com/technetwork/java/javase/8-whats-new-2157071.html) was hailed as a great release for developers, due to the introduction of Streams, Lambda expressions, Method references, Completable future, Optionals and many others things that helped us write code in functional style. It was really a new way to think how we write code. Dare I say the buzz word? It was a "paradigm shift".
 I agree when [Dr. Venkat Subramaniam](http://www.agiledeveloper.com/aboutus.html) Says [Java 9](https://docs.oracle.com/javase/9/whatsnew/toc.htm#JSNEW-GUID-C23AFD78-C777-460B-8ACE-58BE5EA681F6) modularity does nothing for the way we write code but is all for packaging / deploying the code.
 
-Of course there are things in Java 9 that affect us developers and some of those are the ones that we are here to talk about, But Java 9 biggest change the Project Jigsaw, as it is called actually affects how we package and hence at the end deploy code. We will have a look at this in once we look at the Java 9 Modularization.
+Of course there are things in Java 9 that affect us developers and some of those are the ones that we are here to talk about, But biggest change in Java 9, the "Project Jigsaw", as it is called actually affects how we package and hence at the end deploy code. We will have a look at this in once we look at the Java 9 Modularization.
 
 ***
 
