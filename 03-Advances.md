@@ -1,5 +1,6 @@
-![Jigsaw](https://picodotdev.github.io/blog-bitix/assets/images/posts/2017/263/duke-java-9.png)
-[Image Source](https://picodotdev.github.io/blog-bitix/2017/09/novedades-y-nuevas-caracteristicas-de-java-9-los-modulos/)
+<a href="https://picodotdev.github.io/blog-bitix/2017/09/novedades-y-nuevas-caracteristicas-de-java-9-los-modulos/">
+<img src="https://picodotdev.github.io/blog-bitix/assets/images/posts/2017/263/duke-java-9.png" width="500"></a>
+
 
 
 [Short Intro](https://docs.oracle.com/javase/9/whatsnew/toc.htm#JSNEW-GUID-527735CF-44E1-4144-919B-E7D7CC9CDD4D)
