@@ -1,3 +1,6 @@
+* This page :: https://github.com/gurukulkarni/Java-9-Discovery/wiki
+* Discussion :: https://gitter.im/IDnow-Meetups/Java-9-Discovery
+
 1. [Collection of methods](http://openjdk.java.net/jeps/269)
      * List.of
      * Set.of
