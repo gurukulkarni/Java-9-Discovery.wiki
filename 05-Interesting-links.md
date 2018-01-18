@@ -10,3 +10,9 @@
 * [Real World Java EE Patterns -- Adam Bien](http://www.lulu.com/shop/adam-bien/real-world-java-ee-patterns-rethinking-best-practices/paperback/product-20372080.html)
 * [Adam Bien's Youtube channel](https://www.youtube.com/user/bienadam)
 * [Adam Bien's Excellent Online Workshops](http://airhacks.io/)
+
+
+***
+
+* [Java 9 Overview](https://zeroturnaround.com/rebellabs/the-best-java-9-language-and-api-improvements/)
+* [Java 9 Cheat Sheet](https://zeroturnaround.com/rebellabs/java-9-modules-cheat-sheet/)
