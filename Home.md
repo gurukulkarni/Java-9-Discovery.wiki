@@ -1,3 +1,6 @@
+* This page :: https://github.com/gurukulkarni/Java-9-Discovery/wiki
+* Discussion :: https://gitter.im/IDnow-Meetups/Java-9-Discovery
+
 # Welcome to the Java-9-Discovery Meetup.
 <a href="https://blog.takipi.com/java-9-will-change-the-way-you-traverse-stack-traces/">
 <img src="https://384uqqh5pka2ma24ild282mv-wpengine.netdna-ssl.com/wp-content/uploads/2017/01/java9.png" width="200"></a>
